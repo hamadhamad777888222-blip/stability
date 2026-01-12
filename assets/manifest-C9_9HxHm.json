@@ -1,0 +1,17 @@
+
+{
+  "name": "ثبات - رفيق طالب القرآن",
+  "short_name": "ثبات",
+  "description": "تطبيق تعليمي ذكي لطلاب حلقات القرآن الكريم",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fdfcf7",
+  "theme_color": "#064e3b",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2904/2904832.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
